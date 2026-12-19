@@ -1,0 +1,10 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'QuadraticDynamics.reverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticDynamics.trace_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticDynamics.ray_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticDynamics.tangent_from_slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticDynamics.exclude_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticDynamics.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Exact Integer Certificate Verifier (python3 -I -B verify_pc1584.py) ===
+All closed parameter boxes verified. {'branch': 2178, 'multiplier': 7591, 'fold': 8167}
